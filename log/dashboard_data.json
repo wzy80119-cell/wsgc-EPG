@@ -1,10 +1,10 @@
 {
-  "lastUpdate": "2026-12-16 11:48:04",
+  "lastUpdate": "2026-12-16 16:56:54",
   "whitelistChannels": 657,
-  "matchedChannels": 339,
-  "unmatchedChannels": 318,
-  "totalPrograms": 27810,
-  "filteredPrograms": 24532,
+  "matchedChannels": 338,
+  "unmatchedChannels": 319,
+  "totalPrograms": 27711,
+  "filteredPrograms": 24614,
   "dateRange": "20261215 ~ 20261223",
   "aliasCount": 719,
   "epgSources": [
@@ -39,9 +39,9 @@
     {
       "name": "tv-mao",
       "enabled": true,
-      "channels": 122,
-      "programs": 2834,
-      "matched": 57
+      "channels": 120,
+      "programs": 2817,
+      "matched": 56
     },
     {
       "name": "zmt",
@@ -165,6 +165,7 @@
     "黄岛生活",
     "淄博新闻综合",
     "淄博影视",
+    "济宁综合",
     "青岛QTV-5",
     "青岛QTV-4",
     "曲阜综合",
@@ -392,9 +393,7 @@
     "iHOT爱科学",
     "iHOT爱旅行"
   ],
-  "lowProgramChannels": [
-    "济宁综合"
-  ],
+  "lowProgramChannels": [],
   "gapChannels": [
     "广西卫视",
     "海南卫视",
@@ -1400,9 +1399,9 @@
     {
       "id": "湖北卫视",
       "name": "湖北卫视",
-      "programs": 230,
-      "todayPrograms": 27,
-      "source": "tv-mao",
+      "programs": 201,
+      "todayPrograms": 23,
+      "source": "epgpw",
       "aliases": [
         "湖北卫视高清"
       ],
@@ -1546,9 +1545,9 @@
     {
       "id": "山东卫视",
       "name": "山东卫视",
-      "programs": 189,
-      "todayPrograms": 30,
-      "source": "tv-mao",
+      "programs": 166,
+      "todayPrograms": 31,
+      "source": "epgpw",
       "aliases": [
         "山东卫视高清"
       ],
@@ -2699,9 +2698,9 @@
     {
       "id": "济宁综合",
       "name": "济宁综合",
-      "programs": 1,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "tv-mao",
+      "source": "",
       "aliases": [
         "济宁综合频道"
       ],
@@ -2711,7 +2710,7 @@
     {
       "id": "济南教育",
       "name": "济南教育",
-      "programs": 36,
+      "programs": 44,
       "todayPrograms": 22,
       "source": "tv-mao",
       "aliases": [
@@ -2761,9 +2760,9 @@
     {
       "id": "日照新闻",
       "name": "日照新闻",
-      "programs": 36,
-      "todayPrograms": 17,
-      "source": "tv-mao",
+      "programs": 43,
+      "todayPrograms": 19,
+      "source": "epgpw",
       "aliases": [
         "日照新闻综合",
         "RZTV-1"
@@ -2842,9 +2841,9 @@
     {
       "id": "济南鲁中",
       "name": "济南鲁中",
-      "programs": 36,
-      "todayPrograms": 21,
-      "source": "tv-mao",
+      "programs": 45,
+      "todayPrograms": 22,
+      "source": "epgpw",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -3024,7 +3023,7 @@
     {
       "id": "潍坊新闻综合",
       "name": "潍坊新闻综合",
-      "programs": 57,
+      "programs": 48,
       "todayPrograms": 24,
       "source": "tv-mao",
       "aliases": [
@@ -3037,9 +3036,9 @@
     {
       "id": "泰安综合",
       "name": "泰安综合",
-      "programs": 16,
-      "todayPrograms": 9,
-      "source": "tv-mao",
+      "programs": 19,
+      "todayPrograms": 12,
+      "source": "epgpw",
       "aliases": [
         "TATV-1"
       ],
@@ -3049,7 +3048,7 @@
     {
       "id": "潍坊公共",
       "name": "潍坊公共",
-      "programs": 42,
+      "programs": 38,
       "todayPrograms": 19,
       "source": "tv-mao",
       "aliases": [
@@ -3242,7 +3241,7 @@
     {
       "id": "济南新闻",
       "name": "济南新闻",
-      "programs": 34,
+      "programs": 32,
       "todayPrograms": 17,
       "source": "tv-mao",
       "aliases": [
@@ -3300,9 +3299,9 @@
     {
       "id": "滨州民生",
       "name": "滨州民生",
-      "programs": 57,
-      "todayPrograms": 27,
-      "source": "tv-mao",
+      "programs": 50,
+      "todayPrograms": 34,
+      "source": "epgpw",
       "aliases": [
         "滨州民生频道",
         "滨州公共",
@@ -3404,7 +3403,7 @@
     {
       "id": "潍坊经济生活",
       "name": "潍坊经济生活",
-      "programs": 64,
+      "programs": 56,
       "todayPrograms": 28,
       "source": "tv-mao",
       "aliases": [
@@ -3442,7 +3441,7 @@
     {
       "id": "烟台经济",
       "name": "烟台经济",
-      "programs": 45,
+      "programs": 46,
       "todayPrograms": 23,
       "source": "tv-mao",
       "aliases": [
@@ -3592,9 +3591,9 @@
     {
       "id": "山东教育",
       "name": "山东教育",
-      "programs": 180,
-      "todayPrograms": 38,
-      "source": "tv-mao",
+      "programs": 153,
+      "todayPrograms": 39,
+      "source": "epgpw",
       "aliases": [
         "山东教育卫视",
         "山东教育台",
@@ -3640,9 +3639,9 @@
     {
       "id": "黄冈新闻综合",
       "name": "黄冈新闻综合",
-      "programs": 49,
+      "programs": 58,
       "todayPrograms": 27,
-      "source": "tv-mao",
+      "source": "epgpw",
       "aliases": [
         "黄冈新闻"
       ],
@@ -3664,9 +3663,9 @@
     {
       "id": "湖北综合",
       "name": "湖北综合",
-      "programs": 110,
-      "todayPrograms": 31,
-      "source": "tv-mao",
+      "programs": 74,
+      "todayPrograms": 39,
+      "source": "zmt",
       "aliases": [
         "湖北综合频道"
       ],
@@ -3676,9 +3675,9 @@
     {
       "id": "黄冈生活",
       "name": "黄冈生活",
-      "programs": 54,
-      "todayPrograms": 27,
-      "source": "tv-mao",
+      "programs": 64,
+      "todayPrograms": 36,
+      "source": "epgpw",
       "aliases": [
         "黄冈生活频道"
       ],
@@ -3688,8 +3687,8 @@
     {
       "id": "湖北教育",
       "name": "湖北教育",
-      "programs": 51,
-      "todayPrograms": 17,
+      "programs": 35,
+      "todayPrograms": 19,
       "source": "tv-mao",
       "aliases": [
         "湖北教育频道"
@@ -3724,7 +3723,7 @@
     {
       "id": "湖北垄上",
       "name": "湖北垄上",
-      "programs": 85,
+      "programs": 56,
       "todayPrograms": 27,
       "source": "tv-mao",
       "aliases": [
@@ -3736,9 +3735,9 @@
     {
       "id": "随州综合",
       "name": "随州综合",
-      "programs": 39,
+      "programs": 47,
       "todayPrograms": 22,
-      "source": "tv-mao",
+      "source": "epgpw",
       "aliases": [
         "随州综合频道"
       ],
@@ -3748,9 +3747,9 @@
     {
       "id": "随州农村",
       "name": "随州农村",
-      "programs": 38,
+      "programs": 48,
       "todayPrograms": 22,
-      "source": "tv-mao",
+      "source": "epgpw",
       "aliases": [
         "随州农村频道"
       ],
@@ -3760,7 +3759,7 @@
     {
       "id": "湖北经济",
       "name": "湖北经济",
-      "programs": 89,
+      "programs": 57,
       "todayPrograms": 28,
       "source": "tv-mao",
       "aliases": [
@@ -3784,9 +3783,9 @@
     {
       "id": "襄阳新闻综合",
       "name": "襄阳新闻综合",
-      "programs": 44,
-      "todayPrograms": 23,
-      "source": "tv-mao",
+      "programs": 52,
+      "todayPrograms": 30,
+      "source": "epgpw",
       "aliases": [
         "襄阳新闻综合频道",
         "襄阳新闻",
@@ -3798,9 +3797,9 @@
     {
       "id": "襄阳经济",
       "name": "襄阳经济",
-      "programs": 38,
+      "programs": 51,
       "todayPrograms": 23,
-      "source": "tv-mao",
+      "source": "epgpw",
       "aliases": [
         "襄阳经济频道",
         "襄阳经济生活"
@@ -3811,7 +3810,7 @@
     {
       "id": "湖北影视",
       "name": "湖北影视",
-      "programs": 76,
+      "programs": 49,
       "todayPrograms": 22,
       "source": "tv-mao",
       "aliases": [
@@ -3823,9 +3822,9 @@
     {
       "id": "宜昌旅游生活",
       "name": "宜昌旅游生活",
-      "programs": 51,
+      "programs": 64,
       "todayPrograms": 24,
-      "source": "tv-mao",
+      "source": "epgpw",
       "aliases": [],
       "hasGap": true,
       "gaps": 1
@@ -3833,9 +3832,9 @@
     {
       "id": "黄石新闻",
       "name": "黄石新闻",
-      "programs": 41,
-      "todayPrograms": 20,
-      "source": "tv-mao",
+      "programs": 51,
+      "todayPrograms": 27,
+      "source": "epgpw",
       "aliases": [
         "黄石新闻频道",
         "黄石新闻综合"
@@ -3918,7 +3917,7 @@
     {
       "id": "孝感孝南",
       "name": "孝感孝南",
-      "programs": 49,
+      "programs": 52,
       "todayPrograms": 26,
       "source": "tv-mao",
       "aliases": [
@@ -3930,7 +3929,7 @@
     {
       "id": "武汉电视剧",
       "name": "武汉电视剧",
-      "programs": 39,
+      "programs": 40,
       "todayPrograms": 20,
       "source": "tv-mao",
       "aliases": [
@@ -3954,7 +3953,7 @@
     {
       "id": "武汉都市文体",
       "name": "武汉都市文体",
-      "programs": 72,
+      "programs": 73,
       "todayPrograms": 37,
       "source": "tv-mao",
       "aliases": [
@@ -3978,7 +3977,7 @@
     {
       "id": "武汉新闻综合",
       "name": "武汉新闻综合",
-      "programs": 62,
+      "programs": 64,
       "todayPrograms": 32,
       "source": "tv-mao",
       "aliases": [
@@ -4001,9 +4000,9 @@
     {
       "id": "宜昌综合",
       "name": "宜昌综合",
-      "programs": 39,
+      "programs": 51,
       "todayPrograms": 19,
-      "source": "tv-mao",
+      "source": "epgpw",
       "aliases": [
         "宜昌综合频道"
       ],
@@ -4038,9 +4037,9 @@
     {
       "id": "孝感新闻",
       "name": "孝感新闻",
-      "programs": 50,
+      "programs": 62,
       "todayPrograms": 28,
-      "source": "tv-mao",
+      "source": "epgpw",
       "aliases": [
         "孝感新闻频道",
         "孝感新闻综合"
@@ -5908,9 +5907,9 @@
     {
       "id": "黄石都市",
       "name": "黄石都市",
-      "programs": 50,
-      "todayPrograms": 24,
-      "source": "tv-mao",
+      "programs": 61,
+      "todayPrograms": 33,
+      "source": "epgpw",
       "aliases": [
         "黄石都市频道"
       ],
