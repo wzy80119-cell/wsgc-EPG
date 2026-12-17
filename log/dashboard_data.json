@@ -1,10 +1,10 @@
 {
-  "lastUpdate": "2026-12-17 02:59:33",
+  "lastUpdate": "2026-12-17 08:57:50",
   "whitelistChannels": 657,
   "matchedChannels": 340,
   "unmatchedChannels": 317,
-  "totalPrograms": 28311,
-  "filteredPrograms": 20278,
+  "totalPrograms": 28344,
+  "filteredPrograms": 20261,
   "dateRange": "20261216 ~ 20261224",
   "aliasCount": 719,
   "epgSources": [
@@ -39,8 +39,8 @@
     {
       "name": "tv-mao",
       "enabled": true,
-      "channels": 120,
-      "programs": 2817,
+      "channels": 119,
+      "programs": 2833,
       "matched": 56
     },
     {
@@ -1453,8 +1453,8 @@
       "id": "湖北卫视",
       "name": "湖北卫视",
       "programs": 188,
-      "todayPrograms": 20,
-      "source": "tv-mao",
+      "todayPrograms": 19,
+      "source": "epgpw",
       "aliases": [
         "湖北卫视高清"
       ],
@@ -1599,7 +1599,7 @@
       "id": "山东卫视",
       "name": "山东卫视",
       "programs": 162,
-      "todayPrograms": 34,
+      "todayPrograms": 30,
       "source": "epgpw",
       "aliases": [
         "山东卫视高清"
@@ -3076,8 +3076,8 @@
     {
       "id": "潍坊新闻综合",
       "name": "潍坊新闻综合",
-      "programs": 48,
-      "todayPrograms": 24,
+      "programs": 66,
+      "todayPrograms": 33,
       "source": "tv-mao",
       "aliases": [
         "潍坊新闻频道",
@@ -3101,8 +3101,8 @@
     {
       "id": "潍坊公共",
       "name": "潍坊公共",
-      "programs": 38,
-      "todayPrograms": 19,
+      "programs": 42,
+      "todayPrograms": 21,
       "source": "tv-mao",
       "aliases": [
         "潍坊公共频道",
@@ -3294,8 +3294,8 @@
     {
       "id": "济南新闻",
       "name": "济南新闻",
-      "programs": 32,
-      "todayPrograms": 15,
+      "programs": 33,
+      "todayPrograms": 18,
       "source": "tv-mao",
       "aliases": [
         "济南新闻综合"
@@ -3306,7 +3306,7 @@
     {
       "id": "济南都市",
       "name": "济南都市",
-      "programs": 53,
+      "programs": 52,
       "todayPrograms": 26,
       "source": "tv-mao",
       "aliases": [
@@ -3352,8 +3352,8 @@
     {
       "id": "滨州民生",
       "name": "滨州民生",
-      "programs": 44,
-      "todayPrograms": 10,
+      "programs": 29,
+      "todayPrograms": 8,
       "source": "epgpw",
       "aliases": [
         "滨州民生频道",
@@ -3456,8 +3456,8 @@
     {
       "id": "潍坊经济生活",
       "name": "潍坊经济生活",
-      "programs": 56,
-      "todayPrograms": 28,
+      "programs": 72,
+      "todayPrograms": 36,
       "source": "tv-mao",
       "aliases": [
         "潍坊生活频道",
@@ -3536,7 +3536,7 @@
     {
       "id": "聊城综合",
       "name": "聊城综合",
-      "programs": 35,
+      "programs": 36,
       "todayPrograms": 18,
       "source": "tv-mao",
       "aliases": [
@@ -3549,7 +3549,7 @@
       "id": "东营新闻",
       "name": "东营新闻",
       "programs": 53,
-      "todayPrograms": 27,
+      "todayPrograms": 26,
       "source": "tv-mao",
       "aliases": [
         "东营综合频道",
@@ -3716,7 +3716,7 @@
     {
       "id": "湖北综合",
       "name": "湖北综合",
-      "programs": 110,
+      "programs": 109,
       "todayPrograms": 35,
       "source": "tv-mao",
       "aliases": [
@@ -3776,7 +3776,7 @@
     {
       "id": "湖北垄上",
       "name": "湖北垄上",
-      "programs": 85,
+      "programs": 87,
       "todayPrograms": 29,
       "source": "tv-mao",
       "aliases": [
@@ -3812,8 +3812,8 @@
     {
       "id": "湖北经济",
       "name": "湖北经济",
-      "programs": 85,
-      "todayPrograms": 29,
+      "programs": 87,
+      "todayPrograms": 30,
       "source": "tv-mao",
       "aliases": [
         "湖北经济频道"
@@ -3863,7 +3863,7 @@
     {
       "id": "湖北影视",
       "name": "湖北影视",
-      "programs": 76,
+      "programs": 81,
       "todayPrograms": 27,
       "source": "tv-mao",
       "aliases": [
@@ -3899,7 +3899,7 @@
       "id": "武汉教育电视",
       "name": "武汉教育电视",
       "programs": 71,
-      "todayPrograms": 35,
+      "todayPrograms": 36,
       "source": "tv-mao",
       "aliases": [
         "武汉教育电视台"
@@ -4006,8 +4006,8 @@
     {
       "id": "武汉都市文体",
       "name": "武汉都市文体",
-      "programs": 73,
-      "todayPrograms": 36,
+      "programs": 74,
+      "todayPrograms": 38,
       "source": "tv-mao",
       "aliases": [
         "武汉都市文体频道"
