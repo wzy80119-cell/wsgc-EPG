@@ -1,10 +1,10 @@
 {
-  "lastUpdate": "2026-12-28 08:19:05",
+  "lastUpdate": "2026-12-28 17:49:14",
   "whitelistChannels": 657,
-  "matchedChannels": 340,
-  "unmatchedChannels": 317,
-  "totalPrograms": 30063,
-  "filteredPrograms": 13720,
+  "matchedChannels": 282,
+  "unmatchedChannels": 375,
+  "totalPrograms": 28604,
+  "filteredPrograms": 26196,
   "dateRange": "20261227 ~ 20270104",
   "aliasCount": 719,
   "epgSources": [
@@ -60,9 +60,9 @@
     {
       "name": "epgpw",
       "enabled": true,
-      "channels": 15926,
-      "programs": 31534,
-      "matched": 453
+      "channels": 15938,
+      "programs": 42551,
+      "matched": 355
     },
     {
       "name": "占位",
@@ -73,6 +73,10 @@
     }
   ],
   "unmatchedList": [
+    "CGTN阿语",
+    "CGTN法语",
+    "CGTN西语",
+    "CGTN俄语",
     "中学生",
     "CCTV央视文化精品",
     "北京卫视4K",
@@ -180,6 +184,7 @@
     "枣庄新闻综合",
     "张店综合",
     "邹城综合",
+    "日照科教",
     "莒县综合",
     "五莲新闻",
     "河东综合",
@@ -216,6 +221,7 @@
     "山东文旅",
     "武汉少儿",
     "襄阳影视娱乐",
+    "襄阳公共",
     "孝感影视",
     "武汉经济",
     "十堰教育",
@@ -225,11 +231,20 @@
     "武汉文体",
     "武汉外语",
     "十堰武当",
+    "十堰新闻",
+    "孝感公共",
     "北京IPTV4K",
+    "北京体育休闲",
+    "北京新闻",
     "北京IPTV淘娱乐",
+    "北京纪实科教",
     "北京国际",
+    "北京文艺",
+    "北京生活",
     "北京IPTV淘BABY",
     "北京IPTV淘电影",
+    "北京影视",
+    "北京财经",
     "北京IPTV淘剧场",
     "五星体育",
     "河南乡村",
@@ -240,11 +255,17 @@
     "南京教育科技",
     "南京十八生活",
     "南京文旅纪录",
+    "苏州新闻综合",
+    "苏州社会经济",
     "苏州文化生活",
     "苏州生活资讯",
     "无锡新闻综合",
     "无锡都市资讯",
     "常州综合",
+    "吉视生活",
+    "吉视都市",
+    "吉视影视",
+    "吉视乡村",
     "吉视教育",
     "广东经济",
     "广东珠江",
@@ -307,6 +328,8 @@
     "书画",
     "青岛QTV-1",
     "青岛QTV-3",
+    "十堰经济",
+    "广州新闻",
     "广州综合",
     "峨眉电影4K",
     "精彩影视",
@@ -316,6 +339,8 @@
     "现代女性",
     "中医药",
     "南国都市",
+    "安徽综艺体育",
+    "四川经济",
     "四川文化旅游",
     "四川新闻",
     "四川影视文艺",
@@ -328,9 +353,12 @@
     "成都影视文艺",
     "成都公共",
     "成都少儿",
+    "重庆新闻",
     "重庆红叶",
     "重庆影视剧",
+    "重庆文体娱乐",
     "重庆红岩文化",
+    "重庆社会与法",
     "重庆新农村",
     "重庆移动",
     "重庆党员教育",
@@ -339,20 +367,35 @@
     "广东国际",
     "广东移动",
     "汕头新闻综合",
+    "汕头经济生活",
     "深圳财经",
+    "深圳移动",
     "深圳国际",
+    "深圳少儿",
+    "深圳都市",
+    "湖南经视",
     "湖南都市",
+    "湖南国际",
     "上海新闻综合",
     "上海都市",
     "上海教育",
+    "浙江教科影视",
     "浙江新闻",
     "浙江国际",
     "之江纪录",
+    "杭州综合",
+    "杭州西湖明珠",
+    "杭州生活",
     "杭州青少体育",
     "绍兴新闻综合",
     "绍兴公共频道",
     "绍兴文化影视",
     "广西国际",
+    "江西新闻",
+    "江西少儿",
+    "江西公共农业",
+    "江西都市",
+    "江西经济生活",
     "陕西新闻资讯",
     "陕西体育休闲",
     "西安商务资讯",
@@ -365,15 +408,30 @@
     "海口2台",
     "海口3台",
     "三亚1台",
+    "天津新闻",
+    "天津教育",
+    "贵州公共",
+    "贵州影视文艺",
+    "贵州大众生活",
     "贵州法制",
+    "贵州科教健康",
     "宁夏文旅",
     "黄河电视台",
     "甘肃公共应急",
+    "青海经视",
     "青海综合",
+    "青海都市",
+    "黑龙江少儿",
     "黑龙江农业科教",
+    "黑龙江新闻法治",
+    "黑龙江都市",
+    "黑龙江文体",
+    "黑龙江影视",
     "内蒙古新闻综合",
     "内蒙古经济生活",
+    "内蒙古农牧",
     "内蒙古文体娱乐",
+    "内蒙古少儿",
     "蒙语卫视",
     "维吾尔语新闻综合",
     "哈萨克语新闻综合",
@@ -392,22 +450,11 @@
     "iHOT爱旅行"
   ],
   "lowProgramChannels": [
-    "CGTN纪录",
-    "CGTN阿语",
-    "CGTN法语",
-    "CGTN西语",
-    "CGTN俄语",
-    "CCTV卫生健康",
-    "CCTV电视指南",
-    "CHC家庭影院",
-    "求索纪录",
-    "经典剧场",
     "德州生活",
     "济宁综合",
     "日照新闻",
     "济南鲁中",
     "临沂综合",
-    "日照科教",
     "泰安综合",
     "德州新闻",
     "东营公共",
@@ -417,7 +464,6 @@
     "东营新闻",
     "黄冈新闻综合",
     "黄冈生活",
-    "襄阳公共",
     "随州综合",
     "随州农村",
     "襄阳新闻综合",
@@ -427,118 +473,44 @@
     "孝感孝南",
     "葛洲坝台",
     "宜昌综合",
-    "十堰新闻",
     "孝感新闻",
-    "孝感公共",
-    "北京体育休闲",
-    "北京新闻",
-    "北京纪实科教",
-    "北京文艺",
-    "北京生活",
-    "北京影视",
-    "北京财经",
-    "金色学堂",
-    "劲爆体育",
-    "乐游",
     "河北三农",
     "河北都市",
     "河北文旅公共",
     "河北少儿科教",
-    "江苏国际",
-    "南京新闻综合",
-    "苏州新闻综合",
-    "苏州社会经济",
-    "无锡电视娱乐",
-    "无锡电视经济",
-    "无锡电视生活",
-    "吉视生活",
-    "吉视综艺·文化",
-    "吉视都市",
-    "吉视影视",
-    "吉视乡村",
-    "广东影视",
-    "澳视澳门",
     "菏泽-1",
     "黄石都市",
-    "十堰经济",
-    "卡酷少儿",
-    "广州新闻",
-    "优优宝贝",
-    "中华特产",
-    "安徽综艺体育",
-    "四川经济",
-    "重庆新闻",
-    "重庆文体娱乐",
-    "重庆社会与法",
-    "汕头经济生活",
-    "深圳电视剧",
-    "深圳移动",
-    "深圳少儿",
-    "深圳都市",
-    "湖南经视",
     "湖南娱乐",
     "湖南电影",
     "湖南电视剧",
     "湖南爱晚",
-    "湖南国际",
-    "浙江经济生活",
-    "浙江教科影视",
-    "杭州综合",
-    "杭州西湖明珠",
-    "杭州生活",
-    "杭州导视",
-    "广西综艺旅游",
-    "江西新闻",
-    "江西少儿",
-    "江西公共农业",
-    "江西都市",
-    "江西经济生活",
-    "西安新闻综合",
-    "西安都市",
-    "西安影视",
-    "西安丝路",
-    "厦门综合",
     "云南都市",
     "云南娱乐",
     "云南影视",
     "云南康旅",
-    "天津新闻",
-    "天津教育",
-    "贵州公共",
-    "贵州影视文艺",
-    "贵州大众生活",
-    "贵州科教健康",
-    "藏语卫视",
-    "西藏影视文化",
     "甘肃少儿",
-    "甘肃科教",
-    "甘肃文化影视",
-    "青海经视",
-    "青海都市",
-    "黑龙江少儿",
-    "黑龙江新闻法治",
-    "黑龙江都市",
-    "黑龙江文体",
-    "黑龙江影视",
-    "内蒙古农牧",
-    "内蒙古少儿",
-    "汉语综艺"
+    "甘肃科教"
   ],
   "gapChannels": [
-    "CCTV兵器科技",
-    "CCTV世界地理",
+    "CCTV4美洲",
     "CCTV高尔夫网球",
-    "CCTV女性时尚",
     "广西卫视",
+    "海南卫视",
     "辽宁卫视",
+    "西藏卫视",
+    "山东综艺",
+    "山东齐鲁",
+    "动漫秀场",
+    "法治天地",
     "广东少儿",
-    "广西影视"
+    "安徽公共",
+    "广西新闻"
   ],
   "allChannels": [
     {
       "id": "CCTV1",
       "name": "CCTV1",
-      "programs": 166,
+      "programs": 146,
       "todayPrograms": 34,
       "source": "epgpw",
       "aliases": [
@@ -559,7 +531,7 @@
     {
       "id": "NOW爆谷台",
       "name": "NOW爆谷台",
-      "programs": 98,
+      "programs": 103,
       "todayPrograms": 16,
       "source": "epgpw",
       "aliases": [],
@@ -569,7 +541,7 @@
     {
       "id": "NOW爆谷星影台",
       "name": "NOW爆谷星影台",
-      "programs": 95,
+      "programs": 98,
       "todayPrograms": 15,
       "source": "epgpw",
       "aliases": [],
@@ -579,7 +551,7 @@
     {
       "id": "CCTV2",
       "name": "CCTV2",
-      "programs": 252,
+      "programs": 265,
       "todayPrograms": 32,
       "source": "epgpw",
       "aliases": [
@@ -600,7 +572,7 @@
     {
       "id": "CCTV3",
       "name": "CCTV3",
-      "programs": 163,
+      "programs": 166,
       "todayPrograms": 27,
       "source": "epgpw",
       "aliases": [
@@ -621,8 +593,8 @@
     {
       "id": "CCTV4",
       "name": "CCTV4",
-      "programs": 230,
-      "todayPrograms": 19,
+      "programs": 226,
+      "todayPrograms": 7,
       "source": "epgpw",
       "aliases": [
         "CCTV-4",
@@ -643,7 +615,7 @@
     {
       "id": "CCTV4美洲",
       "name": "CCTV4美洲",
-      "programs": 275,
+      "programs": 293,
       "todayPrograms": 39,
       "source": "epgpw",
       "aliases": [
@@ -653,13 +625,13 @@
         "CCTV4美洲HD",
         "CCTV-4美洲HD"
       ],
-      "hasGap": false,
-      "gaps": 0
+      "hasGap": true,
+      "gaps": 1
     },
     {
       "id": "CCTV4欧洲",
       "name": "CCTV4欧洲",
-      "programs": 275,
+      "programs": 288,
       "todayPrograms": 41,
       "source": "epgpw",
       "aliases": [
@@ -675,7 +647,7 @@
     {
       "id": "CCTV5",
       "name": "CCTV5",
-      "programs": 164,
+      "programs": 165,
       "todayPrograms": 25,
       "source": "epgpw",
       "aliases": [
@@ -696,7 +668,7 @@
     {
       "id": "CCTV5+",
       "name": "CCTV5+",
-      "programs": 133,
+      "programs": 137,
       "todayPrograms": 19,
       "source": "epgpw",
       "aliases": [
@@ -717,8 +689,8 @@
     {
       "id": "CCTV6",
       "name": "CCTV6",
-      "programs": 137,
-      "todayPrograms": 14,
+      "programs": 163,
+      "todayPrograms": 19,
       "source": "epgpw",
       "aliases": [
         "CCTV-6",
@@ -738,8 +710,8 @@
     {
       "id": "CCTV7",
       "name": "CCTV7",
-      "programs": 218,
-      "todayPrograms": 28,
+      "programs": 225,
+      "todayPrograms": 29,
       "source": "epgpw",
       "aliases": [
         "CCTV-7",
@@ -759,7 +731,7 @@
     {
       "id": "CCTV8",
       "name": "CCTV8",
-      "programs": 276,
+      "programs": 284,
       "todayPrograms": 39,
       "source": "epgpw",
       "aliases": [
@@ -780,8 +752,8 @@
     {
       "id": "CCTV9",
       "name": "CCTV9",
-      "programs": 193,
-      "todayPrograms": 31,
+      "programs": 204,
+      "todayPrograms": 32,
       "source": "epgpw",
       "aliases": [
         "CCTV-9",
@@ -801,7 +773,7 @@
     {
       "id": "CCTV10",
       "name": "CCTV10",
-      "programs": 218,
+      "programs": 222,
       "todayPrograms": 33,
       "source": "epgpw",
       "aliases": [
@@ -822,7 +794,7 @@
     {
       "id": "CCTV11",
       "name": "CCTV11",
-      "programs": 116,
+      "programs": 121,
       "todayPrograms": 18,
       "source": "epgpw",
       "aliases": [
@@ -843,7 +815,7 @@
     {
       "id": "CCTV12",
       "name": "CCTV12",
-      "programs": 216,
+      "programs": 223,
       "todayPrograms": 30,
       "source": "epgpw",
       "aliases": [
@@ -864,8 +836,8 @@
     {
       "id": "CCTV13",
       "name": "CCTV13",
-      "programs": 222,
-      "todayPrograms": 33,
+      "programs": 243,
+      "todayPrograms": 32,
       "source": "epgpw",
       "aliases": [
         "CCTV-13",
@@ -885,7 +857,7 @@
     {
       "id": "CCTV14",
       "name": "CCTV14",
-      "programs": 123,
+      "programs": 132,
       "todayPrograms": 17,
       "source": "epgpw",
       "aliases": [
@@ -906,7 +878,7 @@
     {
       "id": "CCTV15",
       "name": "CCTV15",
-      "programs": 108,
+      "programs": 117,
       "todayPrograms": 17,
       "source": "epgpw",
       "aliases": [
@@ -927,7 +899,7 @@
     {
       "id": "CCTV16",
       "name": "CCTV16",
-      "programs": 177,
+      "programs": 184,
       "todayPrograms": 26,
       "source": "epgpw",
       "aliases": [
@@ -950,7 +922,7 @@
     {
       "id": "CCTV17",
       "name": "CCTV17",
-      "programs": 214,
+      "programs": 218,
       "todayPrograms": 32,
       "source": "epgpw",
       "aliases": [
@@ -971,7 +943,7 @@
     {
       "id": "CCTV4K",
       "name": "CCTV4K",
-      "programs": 339,
+      "programs": 369,
       "todayPrograms": 32,
       "source": "epgpw",
       "aliases": [
@@ -987,7 +959,7 @@
     {
       "id": "CCTV8K",
       "name": "CCTV8K",
-      "programs": 1828,
+      "programs": 1841,
       "todayPrograms": 277,
       "source": "epgpw",
       "aliases": [
@@ -1003,8 +975,8 @@
     {
       "id": "CGTN",
       "name": "CGTN",
-      "programs": 299,
-      "todayPrograms": 48,
+      "programs": 295,
+      "todayPrograms": 29,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -1013,8 +985,8 @@
     {
       "id": "CGTN纪录",
       "name": "CGTN纪录",
-      "programs": 23,
-      "todayPrograms": 0,
+      "programs": 36,
+      "todayPrograms": 23,
       "source": "epgpw",
       "aliases": [
         "CGTN英文纪录",
@@ -1027,9 +999,9 @@
     {
       "id": "CGTN阿语",
       "name": "CGTN阿语",
-      "programs": 30,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "CGTN阿拉伯语",
         "CGTN阿拉伯语频道",
@@ -1041,9 +1013,9 @@
     {
       "id": "CGTN法语",
       "name": "CGTN法语",
-      "programs": 21,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -1051,9 +1023,9 @@
     {
       "id": "CGTN西语",
       "name": "CGTN西语",
-      "programs": 31,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "CGTN西班牙语",
         "CGTN西班牙语频道",
@@ -1065,9 +1037,9 @@
     {
       "id": "CGTN俄语",
       "name": "CGTN俄语",
-      "programs": 32,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -1088,8 +1060,8 @@
     {
       "id": "CCTV兵器科技",
       "name": "CCTV兵器科技",
-      "programs": 113,
-      "todayPrograms": 36,
+      "programs": 59,
+      "todayPrograms": 19,
       "source": "epgpw",
       "aliases": [
         "兵器科技",
@@ -1097,14 +1069,14 @@
         "CCTV-兵器科技",
         "兵器科技高清"
       ],
-      "hasGap": true,
-      "gaps": 1
+      "hasGap": false,
+      "gaps": 0
     },
     {
       "id": "CCTV世界地理",
       "name": "CCTV世界地理",
-      "programs": 113,
-      "todayPrograms": 37,
+      "programs": 63,
+      "todayPrograms": 23,
       "source": "epgpw",
       "aliases": [
         "世界地理",
@@ -1112,14 +1084,14 @@
         "CCTV-世界地理",
         "世界地理高清"
       ],
-      "hasGap": true,
-      "gaps": 1
+      "hasGap": false,
+      "gaps": 0
     },
     {
       "id": "CCTV卫生健康",
       "name": "CCTV卫生健康",
-      "programs": 27,
-      "todayPrograms": 0,
+      "programs": 40,
+      "todayPrograms": 25,
       "source": "epgpw",
       "aliases": [
         "卫生健康",
@@ -1131,8 +1103,8 @@
     {
       "id": "CCTV风云音乐",
       "name": "CCTV风云音乐",
-      "programs": 66,
-      "todayPrograms": 25,
+      "programs": 41,
+      "todayPrograms": 18,
       "source": "epgpw",
       "aliases": [
         "风云音乐",
@@ -1146,8 +1118,8 @@
     {
       "id": "CCTV风云剧场",
       "name": "CCTV风云剧场",
-      "programs": 73,
-      "todayPrograms": 30,
+      "programs": 55,
+      "todayPrograms": 24,
       "source": "epgpw",
       "aliases": [
         "风云剧场",
@@ -1161,8 +1133,8 @@
     {
       "id": "CCTV风云足球",
       "name": "CCTV风云足球",
-      "programs": 99,
-      "todayPrograms": 36,
+      "programs": 87,
+      "todayPrograms": 39,
       "source": "epgpw",
       "aliases": [
         "风云足球",
@@ -1176,8 +1148,8 @@
     {
       "id": "CCTV怀旧剧场",
       "name": "CCTV怀旧剧场",
-      "programs": 60,
-      "todayPrograms": 21,
+      "programs": 36,
+      "todayPrograms": 15,
       "source": "epgpw",
       "aliases": [
         "怀旧剧场",
@@ -1191,8 +1163,8 @@
     {
       "id": "CCTV第一剧场",
       "name": "CCTV第一剧场",
-      "programs": 67,
-      "todayPrograms": 23,
+      "programs": 44,
+      "todayPrograms": 18,
       "source": "epgpw",
       "aliases": [
         "第一剧场",
@@ -1206,8 +1178,8 @@
     {
       "id": "CCTV央视台球",
       "name": "CCTV央视台球",
-      "programs": 69,
-      "todayPrograms": 21,
+      "programs": 47,
+      "todayPrograms": 20,
       "source": "epgpw",
       "aliases": [
         "央视台球",
@@ -1236,8 +1208,8 @@
     {
       "id": "CCTV高尔夫网球",
       "name": "CCTV高尔夫网球",
-      "programs": 51,
-      "todayPrograms": 18,
+      "programs": 42,
+      "todayPrograms": 19,
       "source": "epgpw",
       "aliases": [
         "高尔夫网球",
@@ -1251,8 +1223,8 @@
     {
       "id": "CCTV电视指南",
       "name": "CCTV电视指南",
-      "programs": 83,
-      "todayPrograms": 0,
+      "programs": 120,
+      "todayPrograms": 80,
       "source": "epgpw",
       "aliases": [
         "电视指南",
@@ -1266,8 +1238,8 @@
     {
       "id": "CCTV女性时尚",
       "name": "CCTV女性时尚",
-      "programs": 75,
-      "todayPrograms": 27,
+      "programs": 44,
+      "todayPrograms": 18,
       "source": "epgpw",
       "aliases": [
         "女性时尚",
@@ -1275,13 +1247,13 @@
         "CCTV-女性时尚",
         "女性时尚高清"
       ],
-      "hasGap": true,
-      "gaps": 1
+      "hasGap": false,
+      "gaps": 0
     },
     {
       "id": "环球奇观",
       "name": "环球奇观",
-      "programs": 216,
+      "programs": 168,
       "todayPrograms": 72,
       "source": "epgpw",
       "aliases": [],
@@ -1291,8 +1263,8 @@
     {
       "id": "发现之旅",
       "name": "发现之旅",
-      "programs": 146,
-      "todayPrograms": 47,
+      "programs": 91,
+      "todayPrograms": 36,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -1301,7 +1273,7 @@
     {
       "id": "老故事",
       "name": "老故事",
-      "programs": 129,
+      "programs": 92,
       "todayPrograms": 42,
       "source": "epgpw",
       "aliases": [],
@@ -1311,8 +1283,8 @@
     {
       "id": "安徽卫视",
       "name": "安徽卫视",
-      "programs": 224,
-      "todayPrograms": 37,
+      "programs": 241,
+      "todayPrograms": 38,
       "source": "epgpw",
       "aliases": [
         "安徽卫视高清"
@@ -1323,7 +1295,7 @@
     {
       "id": "北京卫视",
       "name": "北京卫视",
-      "programs": 221,
+      "programs": 236,
       "todayPrograms": 36,
       "source": "epgpw",
       "aliases": [
@@ -1349,8 +1321,8 @@
     {
       "id": "兵团卫视",
       "name": "兵团卫视",
-      "programs": 207,
-      "todayPrograms": 28,
+      "programs": 220,
+      "todayPrograms": 29,
       "source": "epgpw",
       "aliases": [
         "兵团卫视高清"
@@ -1361,9 +1333,9 @@
     {
       "id": "大湾区卫视",
       "name": "大湾区卫视",
-      "programs": 34,
+      "programs": 16,
       "todayPrograms": 16,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -1371,7 +1343,7 @@
     {
       "id": "东南卫视",
       "name": "东南卫视",
-      "programs": 197,
+      "programs": 212,
       "todayPrograms": 25,
       "source": "epgpw",
       "aliases": [
@@ -1383,8 +1355,8 @@
     {
       "id": "东方卫视",
       "name": "东方卫视",
-      "programs": 282,
-      "todayPrograms": 40,
+      "programs": 296,
+      "todayPrograms": 41,
       "source": "epgpw",
       "aliases": [
         "东方卫视高清",
@@ -1410,8 +1382,8 @@
     {
       "id": "甘肃卫视",
       "name": "甘肃卫视",
-      "programs": 260,
-      "todayPrograms": 47,
+      "programs": 300,
+      "todayPrograms": 51,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -1420,7 +1392,7 @@
     {
       "id": "广东卫视",
       "name": "广东卫视",
-      "programs": 193,
+      "programs": 201,
       "todayPrograms": 30,
       "source": "epgpw",
       "aliases": [
@@ -1446,20 +1418,20 @@
     {
       "id": "广西卫视",
       "name": "广西卫视",
-      "programs": 207,
-      "todayPrograms": 31,
+      "programs": 226,
+      "todayPrograms": 30,
       "source": "epgpw",
       "aliases": [
         "广西卫视高清"
       ],
       "hasGap": true,
-      "gaps": 4
+      "gaps": 5
     },
     {
       "id": "贵州卫视",
       "name": "贵州卫视",
-      "programs": 190,
-      "todayPrograms": 32,
+      "programs": 182,
+      "todayPrograms": 26,
       "source": "epgpw",
       "aliases": [
         "贵州卫视高清"
@@ -1470,20 +1442,20 @@
     {
       "id": "海南卫视",
       "name": "海南卫视",
-      "programs": 254,
-      "todayPrograms": 38,
+      "programs": 262,
+      "todayPrograms": 39,
       "source": "epgpw",
       "aliases": [
         "海南卫视高清"
       ],
-      "hasGap": false,
-      "gaps": 0
+      "hasGap": true,
+      "gaps": 1
     },
     {
       "id": "河北卫视",
       "name": "河北卫视",
-      "programs": 144,
-      "todayPrograms": 26,
+      "programs": 170,
+      "todayPrograms": 27,
       "source": "epgpw",
       "aliases": [
         "河北卫视高清"
@@ -1494,7 +1466,7 @@
     {
       "id": "河南卫视",
       "name": "河南卫视",
-      "programs": 242,
+      "programs": 253,
       "todayPrograms": 40,
       "source": "epgpw",
       "aliases": [
@@ -1507,7 +1479,7 @@
     {
       "id": "黑龙江卫视",
       "name": "黑龙江卫视",
-      "programs": 221,
+      "programs": 239,
       "todayPrograms": 36,
       "source": "epgpw",
       "aliases": [
@@ -1519,9 +1491,9 @@
     {
       "id": "湖北卫视",
       "name": "湖北卫视",
-      "programs": 260,
-      "todayPrograms": 28,
-      "source": "epgpw",
+      "programs": 308,
+      "todayPrograms": 27,
+      "source": "tv-mao",
       "aliases": [
         "湖北卫视高清"
       ],
@@ -1531,8 +1503,8 @@
     {
       "id": "湖南卫视",
       "name": "湖南卫视",
-      "programs": 225,
-      "todayPrograms": 33,
+      "programs": 223,
+      "todayPrograms": 31,
       "source": "epgpw",
       "aliases": [
         "湖南卫视高清"
@@ -1557,7 +1529,7 @@
     {
       "id": "吉林卫视",
       "name": "吉林卫视",
-      "programs": 241,
+      "programs": 260,
       "todayPrograms": 39,
       "source": "epgpw",
       "aliases": [
@@ -1569,7 +1541,7 @@
     {
       "id": "江苏卫视",
       "name": "江苏卫视",
-      "programs": 190,
+      "programs": 200,
       "todayPrograms": 29,
       "source": "epgpw",
       "aliases": [
@@ -1595,7 +1567,7 @@
     {
       "id": "江西卫视",
       "name": "江西卫视",
-      "programs": 138,
+      "programs": 150,
       "todayPrograms": 24,
       "source": "epgpw",
       "aliases": [
@@ -1607,8 +1579,8 @@
     {
       "id": "辽宁卫视",
       "name": "辽宁卫视",
-      "programs": 222,
-      "todayPrograms": 32,
+      "programs": 234,
+      "todayPrograms": 30,
       "source": "epgpw",
       "aliases": [
         "辽宁卫视高清"
@@ -1619,8 +1591,8 @@
     {
       "id": "内蒙古卫视",
       "name": "内蒙古卫视",
-      "programs": 216,
-      "todayPrograms": 37,
+      "programs": 230,
+      "todayPrograms": 39,
       "source": "epgpw",
       "aliases": [
         "内蒙古卫视高清"
@@ -1631,8 +1603,8 @@
     {
       "id": "宁夏卫视",
       "name": "宁夏卫视",
-      "programs": 243,
-      "todayPrograms": 35,
+      "programs": 263,
+      "todayPrograms": 36,
       "source": "epgpw",
       "aliases": [
         "宁夏卫视高清"
@@ -1643,8 +1615,8 @@
     {
       "id": "青海卫视",
       "name": "青海卫视",
-      "programs": 205,
-      "todayPrograms": 30,
+      "programs": 221,
+      "todayPrograms": 29,
       "source": "epgpw",
       "aliases": [
         "青海卫视高清"
@@ -1655,8 +1627,8 @@
     {
       "id": "三沙卫视",
       "name": "三沙卫视",
-      "programs": 135,
-      "todayPrograms": 43,
+      "programs": 97,
+      "todayPrograms": 39,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -1665,9 +1637,9 @@
     {
       "id": "山东卫视",
       "name": "山东卫视",
-      "programs": 220,
-      "todayPrograms": 31,
-      "source": "epgpw",
+      "programs": 255,
+      "todayPrograms": 32,
+      "source": "tv-mao",
       "aliases": [
         "山东卫视高清"
       ],
@@ -1691,7 +1663,7 @@
     {
       "id": "山西卫视",
       "name": "山西卫视",
-      "programs": 173,
+      "programs": 187,
       "todayPrograms": 17,
       "source": "epgpw",
       "aliases": [],
@@ -1701,8 +1673,8 @@
     {
       "id": "陕西卫视",
       "name": "陕西卫视",
-      "programs": 157,
-      "todayPrograms": 23,
+      "programs": 175,
+      "todayPrograms": 25,
       "source": "epgpw",
       "aliases": [
         "陕西卫视高清"
@@ -1713,8 +1685,8 @@
     {
       "id": "深圳卫视",
       "name": "深圳卫视",
-      "programs": 204,
-      "todayPrograms": 34,
+      "programs": 238,
+      "todayPrograms": 38,
       "source": "epgpw",
       "aliases": [
         "深圳卫视高清"
@@ -1739,8 +1711,8 @@
     {
       "id": "四川卫视",
       "name": "四川卫视",
-      "programs": 229,
-      "todayPrograms": 36,
+      "programs": 250,
+      "todayPrograms": 37,
       "source": "epgpw",
       "aliases": [
         "四川卫视高清"
@@ -1765,8 +1737,8 @@
     {
       "id": "天津卫视",
       "name": "天津卫视",
-      "programs": 214,
-      "todayPrograms": 35,
+      "programs": 228,
+      "todayPrograms": 34,
       "source": "epgpw",
       "aliases": [
         "天津卫视高清"
@@ -1778,19 +1750,19 @@
       "id": "西藏卫视",
       "name": "西藏卫视",
       "programs": 271,
-      "todayPrograms": 52,
+      "todayPrograms": 20,
       "source": "epgpw",
       "aliases": [
         "西藏卫视高清"
       ],
-      "hasGap": false,
-      "gaps": 0
+      "hasGap": true,
+      "gaps": 1
     },
     {
       "id": "厦门卫视",
       "name": "厦门卫视",
-      "programs": 171,
-      "todayPrograms": 24,
+      "programs": 178,
+      "todayPrograms": 25,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -1799,8 +1771,8 @@
     {
       "id": "新疆卫视",
       "name": "新疆卫视",
-      "programs": 180,
-      "todayPrograms": 29,
+      "programs": 195,
+      "todayPrograms": 27,
       "source": "epgpw",
       "aliases": [
         "新疆卫视高清"
@@ -1811,7 +1783,7 @@
     {
       "id": "延边卫视",
       "name": "延边卫视",
-      "programs": 150,
+      "programs": 161,
       "todayPrograms": 11,
       "source": "epgpw",
       "aliases": [],
@@ -1821,8 +1793,8 @@
     {
       "id": "浙江卫视",
       "name": "浙江卫视",
-      "programs": 213,
-      "todayPrograms": 36,
+      "programs": 228,
+      "todayPrograms": 37,
       "source": "epgpw",
       "aliases": [
         "浙江卫视高清"
@@ -1847,8 +1819,8 @@
     {
       "id": "重庆卫视",
       "name": "重庆卫视",
-      "programs": 226,
-      "todayPrograms": 39,
+      "programs": 255,
+      "todayPrograms": 40,
       "source": "epgpw",
       "aliases": [
         "重庆卫视高清"
@@ -1859,8 +1831,8 @@
     {
       "id": "康巴卫视",
       "name": "康巴卫视",
-      "programs": 100,
-      "todayPrograms": 24,
+      "programs": 278,
+      "todayPrograms": 30,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -2115,8 +2087,8 @@
     {
       "id": "CHC动作电影",
       "name": "CHC动作电影",
-      "programs": 71,
-      "todayPrograms": 17,
+      "programs": 52,
+      "todayPrograms": 16,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -2125,8 +2097,8 @@
     {
       "id": "CHC家庭影院",
       "name": "CHC家庭影院",
-      "programs": 16,
-      "todayPrograms": 0,
+      "programs": 27,
+      "todayPrograms": 19,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -2135,8 +2107,8 @@
     {
       "id": "CHC影迷电影",
       "name": "CHC影迷电影",
-      "programs": 44,
-      "todayPrograms": 16,
+      "programs": 40,
+      "todayPrograms": 15,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -2215,8 +2187,8 @@
     {
       "id": "求索纪录",
       "name": "求索纪录",
-      "programs": 9,
-      "todayPrograms": 0,
+      "programs": 12,
+      "todayPrograms": 9,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -2225,8 +2197,8 @@
     {
       "id": "四海钓鱼",
       "name": "四海钓鱼",
-      "programs": 132,
-      "todayPrograms": 52,
+      "programs": 101,
+      "todayPrograms": 45,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -2361,8 +2333,8 @@
     {
       "id": "经典剧场",
       "name": "经典剧场",
-      "programs": 15,
-      "todayPrograms": 0,
+      "programs": 22,
+      "todayPrograms": 14,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -2491,8 +2463,8 @@
     {
       "id": "国学",
       "name": "国学",
-      "programs": 160,
-      "todayPrograms": 57,
+      "programs": 125,
+      "todayPrograms": 58,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -2880,9 +2852,9 @@
     {
       "id": "日照新闻",
       "name": "日照新闻",
-      "programs": 16,
+      "programs": 1,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "tv-mao",
       "aliases": [
         "日照新闻综合",
         "RZTV-1"
@@ -2961,9 +2933,9 @@
     {
       "id": "济南鲁中",
       "name": "济南鲁中",
-      "programs": 10,
+      "programs": 1,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "tv-mao",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -3120,9 +3092,9 @@
     {
       "id": "日照科教",
       "name": "日照科教",
-      "programs": 10,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "日照科教频道",
         "RZTV-2"
@@ -3156,9 +3128,9 @@
     {
       "id": "泰安综合",
       "name": "泰安综合",
-      "programs": 8,
+      "programs": 1,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "tv-mao",
       "aliases": [
         "TATV-1"
       ],
@@ -3419,9 +3391,9 @@
     {
       "id": "滨州民生",
       "name": "滨州民生",
-      "programs": 23,
+      "programs": 1,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "tv-mao",
       "aliases": [
         "滨州民生频道",
         "滨州公共",
@@ -3659,18 +3631,18 @@
     {
       "id": "山东综艺",
       "name": "山东综艺",
-      "programs": 78,
-      "todayPrograms": 23,
+      "programs": 61,
+      "todayPrograms": 22,
       "source": "epgpw",
       "aliases": [],
-      "hasGap": false,
-      "gaps": 0
+      "hasGap": true,
+      "gaps": 1
     },
     {
       "id": "山东生活",
       "name": "山东生活",
-      "programs": 119,
-      "todayPrograms": 43,
+      "programs": 103,
+      "todayPrograms": 46,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -3679,12 +3651,12 @@
     {
       "id": "山东齐鲁",
       "name": "山东齐鲁",
-      "programs": 109,
-      "todayPrograms": 40,
+      "programs": 93,
+      "todayPrograms": 43,
       "source": "epgpw",
       "aliases": [],
-      "hasGap": false,
-      "gaps": 0
+      "hasGap": true,
+      "gaps": 1
     },
     {
       "id": "山东农科",
@@ -3711,9 +3683,9 @@
     {
       "id": "山东教育",
       "name": "山东教育",
-      "programs": 207,
-      "todayPrograms": 32,
-      "source": "epgpw",
+      "programs": 234,
+      "todayPrograms": 39,
+      "source": "tv-mao",
       "aliases": [
         "山东教育卫视",
         "山东教育台",
@@ -3759,9 +3731,9 @@
     {
       "id": "黄冈新闻综合",
       "name": "黄冈新闻综合",
-      "programs": 21,
+      "programs": 1,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "tv-mao",
       "aliases": [
         "黄冈新闻"
       ],
@@ -3819,9 +3791,9 @@
     {
       "id": "襄阳公共",
       "name": "襄阳公共",
-      "programs": 20,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "襄阳公共频道"
       ],
@@ -3855,9 +3827,9 @@
     {
       "id": "随州综合",
       "name": "随州综合",
-      "programs": 21,
+      "programs": 1,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "tv-mao",
       "aliases": [
         "随州综合频道"
       ],
@@ -3867,9 +3839,9 @@
     {
       "id": "随州农村",
       "name": "随州农村",
-      "programs": 18,
+      "programs": 1,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "tv-mao",
       "aliases": [
         "随州农村频道"
       ],
@@ -3903,9 +3875,9 @@
     {
       "id": "襄阳新闻综合",
       "name": "襄阳新闻综合",
-      "programs": 22,
+      "programs": 1,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "tv-mao",
       "aliases": [
         "襄阳新闻综合频道",
         "襄阳新闻",
@@ -3917,9 +3889,9 @@
     {
       "id": "襄阳经济",
       "name": "襄阳经济",
-      "programs": 22,
+      "programs": 1,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "tv-mao",
       "aliases": [
         "襄阳经济频道",
         "襄阳经济生活"
@@ -3942,9 +3914,9 @@
     {
       "id": "宜昌旅游生活",
       "name": "宜昌旅游生活",
-      "programs": 19,
+      "programs": 1,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "tv-mao",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -3952,9 +3924,9 @@
     {
       "id": "黄石新闻",
       "name": "黄石新闻",
-      "programs": 20,
+      "programs": 1,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "tv-mao",
       "aliases": [
         "黄石新闻频道",
         "黄石新闻综合"
@@ -4120,9 +4092,9 @@
     {
       "id": "宜昌综合",
       "name": "宜昌综合",
-      "programs": 17,
+      "programs": 1,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "tv-mao",
       "aliases": [
         "宜昌综合频道"
       ],
@@ -4144,9 +4116,9 @@
     {
       "id": "十堰新闻",
       "name": "十堰新闻",
-      "programs": 19,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "十堰新闻频道",
         "十堰新闻综合"
@@ -4157,9 +4129,9 @@
     {
       "id": "孝感新闻",
       "name": "孝感新闻",
-      "programs": 22,
+      "programs": 1,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "tv-mao",
       "aliases": [
         "孝感新闻频道",
         "孝感新闻综合"
@@ -4170,9 +4142,9 @@
     {
       "id": "孝感公共",
       "name": "孝感公共",
-      "programs": 20,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "孝感公共频道",
         "孝感生活"
@@ -4195,9 +4167,9 @@
     {
       "id": "北京体育休闲",
       "name": "北京体育休闲",
-      "programs": 19,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -4205,9 +4177,9 @@
     {
       "id": "北京新闻",
       "name": "北京新闻",
-      "programs": 21,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -4228,9 +4200,9 @@
     {
       "id": "北京纪实科教",
       "name": "北京纪实科教",
-      "programs": 21,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "纪实科教",
         "BTV纪实科教"
@@ -4251,9 +4223,9 @@
     {
       "id": "北京文艺",
       "name": "北京文艺",
-      "programs": 21,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -4261,9 +4233,9 @@
     {
       "id": "北京生活",
       "name": "北京生活",
-      "programs": 20,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -4297,9 +4269,9 @@
     {
       "id": "北京影视",
       "name": "北京影视",
-      "programs": 21,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -4307,9 +4279,9 @@
     {
       "id": "北京财经",
       "name": "北京财经",
-      "programs": 23,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -4330,8 +4302,8 @@
     {
       "id": "欢笑剧场",
       "name": "欢笑剧场",
-      "programs": 92,
-      "todayPrograms": 40,
+      "programs": 79,
+      "todayPrograms": 38,
       "source": "epgpw",
       "aliases": [
         "欢笑剧场4K",
@@ -4346,8 +4318,8 @@
     {
       "id": "金色学堂",
       "name": "金色学堂",
-      "programs": 66,
-      "todayPrograms": 0,
+      "programs": 124,
+      "todayPrograms": 75,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -4356,8 +4328,8 @@
     {
       "id": "哈哈炫动",
       "name": "哈哈炫动",
-      "programs": 58,
-      "todayPrograms": 18,
+      "programs": 36,
+      "todayPrograms": 13,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -4366,12 +4338,12 @@
     {
       "id": "动漫秀场",
       "name": "动漫秀场",
-      "programs": 270,
-      "todayPrograms": 117,
+      "programs": 232,
+      "todayPrograms": 85,
       "source": "epgpw",
       "aliases": [],
-      "hasGap": false,
-      "gaps": 0
+      "hasGap": true,
+      "gaps": 1
     },
     {
       "id": "五星体育",
@@ -4386,8 +4358,8 @@
     {
       "id": "劲爆体育",
       "name": "劲爆体育",
-      "programs": 13,
-      "todayPrograms": 0,
+      "programs": 20,
+      "todayPrograms": 12,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -4416,7 +4388,7 @@
     {
       "id": "游戏风云",
       "name": "游戏风云",
-      "programs": 102,
+      "programs": 88,
       "todayPrograms": 42,
       "source": "epgpw",
       "aliases": [],
@@ -4426,9 +4398,9 @@
     {
       "id": "生活时尚",
       "name": "生活时尚",
-      "programs": 160,
+      "programs": 112,
       "todayPrograms": 63,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -4436,8 +4408,8 @@
     {
       "id": "都市剧场",
       "name": "都市剧场",
-      "programs": 122,
-      "todayPrograms": 50,
+      "programs": 94,
+      "todayPrograms": 39,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -4446,18 +4418,18 @@
     {
       "id": "法治天地",
       "name": "法治天地",
-      "programs": 125,
-      "todayPrograms": 52,
+      "programs": 108,
+      "todayPrograms": 49,
       "source": "epgpw",
       "aliases": [],
-      "hasGap": false,
-      "gaps": 0
+      "hasGap": true,
+      "gaps": 1
     },
     {
       "id": "乐游",
       "name": "乐游",
-      "programs": 44,
-      "todayPrograms": 0,
+      "programs": 64,
+      "todayPrograms": 40,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -4466,8 +4438,8 @@
     {
       "id": "河南电视剧",
       "name": "河南电视剧",
-      "programs": 26,
-      "todayPrograms": 7,
+      "programs": 22,
+      "todayPrograms": 8,
       "source": "epgpw",
       "aliases": [
         "河南电视剧频道"
@@ -4538,8 +4510,8 @@
     {
       "id": "河南民生",
       "name": "河南民生",
-      "programs": 72,
-      "todayPrograms": 25,
+      "programs": 55,
+      "todayPrograms": 26,
       "source": "epgpw",
       "aliases": [
         "河南民生频道"
@@ -4550,8 +4522,8 @@
     {
       "id": "武术世界",
       "name": "武术世界",
-      "programs": 64,
-      "todayPrograms": 19,
+      "programs": 48,
+      "todayPrograms": 20,
       "source": "epgpw",
       "aliases": [
         "武术世界高清",
@@ -4564,8 +4536,8 @@
     {
       "id": "文物宝库",
       "name": "文物宝库",
-      "programs": 104,
-      "todayPrograms": 31,
+      "programs": 74,
+      "todayPrograms": 30,
       "source": "epgpw",
       "aliases": [
         "文物宝库高清"
@@ -4576,7 +4548,7 @@
     {
       "id": "梨园",
       "name": "梨园",
-      "programs": 48,
+      "programs": 38,
       "todayPrograms": 17,
       "source": "epgpw",
       "aliases": [
@@ -4602,9 +4574,9 @@
     {
       "id": "河北都市",
       "name": "河北都市",
-      "programs": 24,
+      "programs": 12,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [
         "河北都市高清"
       ],
@@ -4652,9 +4624,9 @@
     {
       "id": "河北少儿科教",
       "name": "河北少儿科教",
-      "programs": 17,
+      "programs": 9,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [
         "河北少儿科教高清",
         "河北少儿"
@@ -4685,8 +4657,8 @@
     {
       "id": "江苏综艺",
       "name": "江苏综艺",
-      "programs": 53,
-      "todayPrograms": 15,
+      "programs": 43,
+      "todayPrograms": 19,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -4707,8 +4679,8 @@
     {
       "id": "江苏影视",
       "name": "江苏影视",
-      "programs": 73,
-      "todayPrograms": 27,
+      "programs": 64,
+      "todayPrograms": 30,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -4717,8 +4689,8 @@
     {
       "id": "江苏城市",
       "name": "江苏城市",
-      "programs": 64,
-      "todayPrograms": 23,
+      "programs": 54,
+      "todayPrograms": 24,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -4727,8 +4699,8 @@
     {
       "id": "江苏国际",
       "name": "江苏国际",
-      "programs": 18,
-      "todayPrograms": 0,
+      "programs": 29,
+      "todayPrograms": 17,
       "source": "epgpw",
       "aliases": [
         "江苏国际频道"
@@ -4739,8 +4711,8 @@
     {
       "id": "南京新闻综合",
       "name": "南京新闻综合",
-      "programs": 23,
-      "todayPrograms": 0,
+      "programs": 29,
+      "todayPrograms": 22,
       "source": "epgpw",
       "aliases": [
         "南京新闻",
@@ -4791,9 +4763,9 @@
     {
       "id": "苏州新闻综合",
       "name": "苏州新闻综合",
-      "programs": 21,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "苏州新闻",
         "苏州新闻综合频道"
@@ -4804,9 +4776,9 @@
     {
       "id": "苏州社会经济",
       "name": "苏州社会经济",
-      "programs": 16,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "社会经济",
         "苏州社会经济频道"
@@ -4869,8 +4841,8 @@
     {
       "id": "无锡电视娱乐",
       "name": "无锡电视娱乐",
-      "programs": 11,
-      "todayPrograms": 0,
+      "programs": 13,
+      "todayPrograms": 11,
       "source": "epgpw",
       "aliases": [
         "无锡娱乐",
@@ -4882,8 +4854,8 @@
     {
       "id": "无锡电视经济",
       "name": "无锡电视经济",
-      "programs": 21,
-      "todayPrograms": 0,
+      "programs": 23,
+      "todayPrograms": 20,
       "source": "epgpw",
       "aliases": [
         "无锡经济",
@@ -4896,7 +4868,7 @@
       "id": "无锡电视生活",
       "name": "无锡电视生活",
       "programs": 16,
-      "todayPrograms": 0,
+      "todayPrograms": 15,
       "source": "epgpw",
       "aliases": [
         "无锡生活",
@@ -4921,9 +4893,9 @@
     {
       "id": "吉视生活",
       "name": "吉视生活",
-      "programs": 13,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "吉林生活"
       ],
@@ -4933,8 +4905,8 @@
     {
       "id": "吉视综艺·文化",
       "name": "吉视综艺·文化",
-      "programs": 15,
-      "todayPrograms": 0,
+      "programs": 20,
+      "todayPrograms": 14,
       "source": "epgpw",
       "aliases": [
         "吉林综艺文化",
@@ -4947,9 +4919,9 @@
     {
       "id": "吉视都市",
       "name": "吉视都市",
-      "programs": 14,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "吉林都市"
       ],
@@ -4959,9 +4931,9 @@
     {
       "id": "吉视影视",
       "name": "吉视影视",
-      "programs": 10,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "吉林影视"
       ],
@@ -4971,9 +4943,9 @@
     {
       "id": "吉视乡村",
       "name": "吉视乡村",
-      "programs": 18,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "吉林乡村"
       ],
@@ -4995,8 +4967,8 @@
     {
       "id": "金鹰卡通",
       "name": "金鹰卡通",
-      "programs": 318,
-      "todayPrograms": 124,
+      "programs": 255,
+      "todayPrograms": 126,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -5017,7 +4989,7 @@
     {
       "id": "快乐垂钓",
       "name": "快乐垂钓",
-      "programs": 63,
+      "programs": 48,
       "todayPrograms": 23,
       "source": "epgpw",
       "aliases": [],
@@ -5059,8 +5031,8 @@
     {
       "id": "广东影视",
       "name": "广东影视",
-      "programs": 6,
-      "todayPrograms": 0,
+      "programs": 12,
+      "todayPrograms": 9,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -5109,8 +5081,8 @@
     {
       "id": "天元围棋",
       "name": "天元围棋",
-      "programs": 80,
-      "todayPrograms": 30,
+      "programs": 58,
+      "todayPrograms": 24,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -5129,7 +5101,7 @@
     {
       "id": "TVBS ASIA",
       "name": "TVBS ASIA",
-      "programs": 63,
+      "programs": 71,
       "todayPrograms": 24,
       "source": "epgpw",
       "aliases": [],
@@ -5139,7 +5111,7 @@
     {
       "id": "TVBS NEWS",
       "name": "TVBS NEWS",
-      "programs": 63,
+      "programs": 71,
       "todayPrograms": 24,
       "source": "epgpw",
       "aliases": [],
@@ -5161,7 +5133,7 @@
     {
       "id": "TVBS精采",
       "name": "TVBS精采",
-      "programs": 55,
+      "programs": 61,
       "todayPrograms": 20,
       "source": "epgpw",
       "aliases": [
@@ -5185,7 +5157,7 @@
     {
       "id": "TVBS",
       "name": "TVBS",
-      "programs": 128,
+      "programs": 136,
       "todayPrograms": 21,
       "source": "epgpw",
       "aliases": [],
@@ -5268,7 +5240,7 @@
     {
       "id": "国会频道2台",
       "name": "国会频道2台",
-      "programs": 80,
+      "programs": 84,
       "todayPrograms": 12,
       "source": "epgpw",
       "aliases": [
@@ -5290,7 +5262,7 @@
     {
       "id": "凤凰卫视中文台",
       "name": "凤凰卫视中文台",
-      "programs": 142,
+      "programs": 112,
       "todayPrograms": 47,
       "source": "epgpw",
       "aliases": [
@@ -5314,7 +5286,7 @@
     {
       "id": "TVB星河",
       "name": "TVB星河",
-      "programs": 153,
+      "programs": 159,
       "todayPrograms": 22,
       "source": "epgpw",
       "aliases": [
@@ -5356,7 +5328,7 @@
     {
       "id": "TVBJADE",
       "name": "TVBJADE",
-      "programs": 275,
+      "programs": 286,
       "todayPrograms": 45,
       "source": "epgpw",
       "aliases": [
@@ -5388,7 +5360,7 @@
     {
       "id": "翡翠台",
       "name": "翡翠台",
-      "programs": 287,
+      "programs": 298,
       "todayPrograms": 44,
       "source": "epgpw",
       "aliases": [
@@ -5485,7 +5457,7 @@
     {
       "id": "凤凰卫视资讯台",
       "name": "凤凰卫视资讯台",
-      "programs": 189,
+      "programs": 147,
       "todayPrograms": 62,
       "source": "epgpw",
       "aliases": [
@@ -5531,8 +5503,8 @@
     {
       "id": "澳视澳门",
       "name": "澳视澳门",
-      "programs": 31,
-      "todayPrograms": 0,
+      "programs": 32,
+      "todayPrograms": 31,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -5541,7 +5513,7 @@
     {
       "id": "国会频道1台",
       "name": "国会频道1台",
-      "programs": 80,
+      "programs": 84,
       "todayPrograms": 12,
       "source": "epgpw",
       "aliases": [
@@ -5657,7 +5629,7 @@
     {
       "id": "TVB PLUS",
       "name": "TVB PLUS",
-      "programs": 228,
+      "programs": 243,
       "todayPrograms": 37,
       "source": "epgpw",
       "aliases": [
@@ -5743,7 +5715,7 @@
     {
       "id": "明珠台",
       "name": "明珠台",
-      "programs": 226,
+      "programs": 233,
       "todayPrograms": 37,
       "source": "epgpw",
       "aliases": [
@@ -5755,7 +5727,7 @@
     {
       "id": "ViuTV",
       "name": "ViuTV",
-      "programs": 226,
+      "programs": 239,
       "todayPrograms": 36,
       "source": "epgpw",
       "aliases": [],
@@ -5795,7 +5767,7 @@
     {
       "id": "SUPER FREE",
       "name": "SUPER FREE",
-      "programs": 193,
+      "programs": 221,
       "todayPrograms": 33,
       "source": "epgpw",
       "aliases": [
@@ -5817,7 +5789,7 @@
     {
       "id": "好消息",
       "name": "好消息",
-      "programs": 123,
+      "programs": 150,
       "todayPrograms": 51,
       "source": "epgpw",
       "aliases": [
@@ -5887,7 +5859,7 @@
     {
       "id": "Animax",
       "name": "Animax",
-      "programs": 320,
+      "programs": 333,
       "todayPrograms": 48,
       "source": "epgpw",
       "aliases": [],
@@ -5897,8 +5869,8 @@
     {
       "id": "Love Nature 4K",
       "name": "Love Nature 4K",
-      "programs": 181,
-      "todayPrograms": 27,
+      "programs": 179,
+      "todayPrograms": 17,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -5907,7 +5879,7 @@
     {
       "id": "中国教育1",
       "name": "中国教育1",
-      "programs": 230,
+      "programs": 241,
       "todayPrograms": 33,
       "source": "epgpw",
       "aliases": [
@@ -5922,7 +5894,7 @@
     {
       "id": "中国教育2",
       "name": "中国教育2",
-      "programs": 158,
+      "programs": 165,
       "todayPrograms": 26,
       "source": "epgpw",
       "aliases": [
@@ -5936,7 +5908,7 @@
     {
       "id": "中国教育3",
       "name": "中国教育3",
-      "programs": 222,
+      "programs": 233,
       "todayPrograms": 30,
       "source": "epgpw",
       "aliases": [
@@ -5950,7 +5922,7 @@
     {
       "id": "中国教育4",
       "name": "中国教育4",
-      "programs": 210,
+      "programs": 223,
       "todayPrograms": 33,
       "source": "epgpw",
       "aliases": [
@@ -6027,9 +5999,9 @@
     {
       "id": "黄石都市",
       "name": "黄石都市",
-      "programs": 24,
+      "programs": 1,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "tv-mao",
       "aliases": [
         "黄石都市频道"
       ],
@@ -6049,9 +6021,9 @@
     {
       "id": "十堰经济",
       "name": "十堰经济",
-      "programs": 23,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "十堰经济频道",
         "十堰经济旅游"
@@ -6062,8 +6034,8 @@
     {
       "id": "卡酷少儿",
       "name": "卡酷少儿",
-      "programs": 44,
-      "todayPrograms": 0,
+      "programs": 69,
+      "todayPrograms": 46,
       "source": "epgpw",
       "aliases": [
         "北京卡酷少儿"
@@ -6084,9 +6056,9 @@
     {
       "id": "广州新闻",
       "name": "广州新闻",
-      "programs": 29,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6114,8 +6086,8 @@
     {
       "id": "云南卫视",
       "name": "云南卫视",
-      "programs": 201,
-      "todayPrograms": 31,
+      "programs": 216,
+      "todayPrograms": 32,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -6176,8 +6148,8 @@
     {
       "id": "优优宝贝",
       "name": "优优宝贝",
-      "programs": 34,
-      "todayPrograms": 0,
+      "programs": 50,
+      "todayPrograms": 34,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -6196,8 +6168,8 @@
     {
       "id": "中华特产",
       "name": "中华特产",
-      "programs": 46,
-      "todayPrograms": 0,
+      "programs": 67,
+      "todayPrograms": 46,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -6206,8 +6178,8 @@
     {
       "id": "财富天下",
       "name": "财富天下",
-      "programs": 136,
-      "todayPrograms": 40,
+      "programs": 82,
+      "todayPrograms": 31,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -6226,8 +6198,8 @@
     {
       "id": "环球旅游",
       "name": "环球旅游",
-      "programs": 209,
-      "todayPrograms": 72,
+      "programs": 146,
+      "todayPrograms": 62,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -6236,8 +6208,8 @@
     {
       "id": "汽摩",
       "name": "汽摩",
-      "programs": 481,
-      "todayPrograms": 153,
+      "programs": 287,
+      "todayPrograms": 110,
       "source": "epgpw",
       "aliases": [
         "汽摩频道"
@@ -6261,19 +6233,19 @@
     {
       "id": "安徽公共",
       "name": "安徽公共",
-      "programs": 66,
-      "todayPrograms": 40,
+      "programs": 46,
+      "todayPrograms": 38,
       "source": "epgpw",
       "aliases": [],
-      "hasGap": false,
-      "gaps": 0
+      "hasGap": true,
+      "gaps": 1
     },
     {
       "id": "安徽经济生活",
       "name": "安徽经济生活",
-      "programs": 35,
+      "programs": 22,
       "todayPrograms": 22,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6281,9 +6253,9 @@
     {
       "id": "安徽农业科教",
       "name": "安徽农业科教",
-      "programs": 42,
+      "programs": 20,
       "todayPrograms": 20,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6291,8 +6263,8 @@
     {
       "id": "安徽影视",
       "name": "安徽影视",
-      "programs": 35,
-      "todayPrograms": 19,
+      "programs": 24,
+      "todayPrograms": 20,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -6301,9 +6273,9 @@
     {
       "id": "安徽综艺体育",
       "name": "安徽综艺体育",
-      "programs": 19,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6311,9 +6283,9 @@
     {
       "id": "四川经济",
       "name": "四川经济",
-      "programs": 14,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6441,9 +6413,9 @@
     {
       "id": "重庆新闻",
       "name": "重庆新闻",
-      "programs": 24,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6471,9 +6443,9 @@
     {
       "id": "重庆文体娱乐",
       "name": "重庆文体娱乐",
-      "programs": 19,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6481,9 +6453,9 @@
     {
       "id": "重庆少儿",
       "name": "重庆少儿",
-      "programs": 33,
+      "programs": 17,
       "todayPrograms": 17,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6501,9 +6473,9 @@
     {
       "id": "重庆社会与法",
       "name": "重庆社会与法",
-      "programs": 17,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6601,9 +6573,9 @@
     {
       "id": "汕头经济生活",
       "name": "汕头经济生活",
-      "programs": 14,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6611,8 +6583,8 @@
     {
       "id": "深圳电视剧",
       "name": "深圳电视剧",
-      "programs": 8,
-      "todayPrograms": 0,
+      "programs": 11,
+      "todayPrograms": 8,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -6631,9 +6603,9 @@
     {
       "id": "深圳移动",
       "name": "深圳移动",
-      "programs": 22,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6651,9 +6623,9 @@
     {
       "id": "深圳少儿",
       "name": "深圳少儿",
-      "programs": 13,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6661,9 +6633,9 @@
     {
       "id": "深圳都市",
       "name": "深圳都市",
-      "programs": 15,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6671,9 +6643,9 @@
     {
       "id": "湖南经视",
       "name": "湖南经视",
-      "programs": 16,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6691,9 +6663,9 @@
     {
       "id": "湖南娱乐",
       "name": "湖南娱乐",
-      "programs": 19,
+      "programs": 11,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6701,9 +6673,9 @@
     {
       "id": "湖南电影",
       "name": "湖南电影",
-      "programs": 19,
+      "programs": 10,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6711,9 +6683,9 @@
     {
       "id": "湖南电视剧",
       "name": "湖南电视剧",
-      "programs": 25,
+      "programs": 14,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6721,9 +6693,9 @@
     {
       "id": "湖南爱晚",
       "name": "湖南爱晚",
-      "programs": 16,
+      "programs": 8,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6731,9 +6703,9 @@
     {
       "id": "湖南国际",
       "name": "湖南国际",
-      "programs": 11,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6741,8 +6713,8 @@
     {
       "id": "第一财经",
       "name": "第一财经",
-      "programs": 58,
-      "todayPrograms": 29,
+      "programs": 38,
+      "todayPrograms": 30,
       "source": "epgpw",
       "aliases": [
         "CBN",
@@ -6790,8 +6762,8 @@
     {
       "id": "浙江经济生活",
       "name": "浙江经济生活",
-      "programs": 16,
-      "todayPrograms": 0,
+      "programs": 24,
+      "todayPrograms": 16,
       "source": "epgpw",
       "aliases": [
         "浙江经济"
@@ -6802,9 +6774,9 @@
     {
       "id": "浙江民生休闲",
       "name": "浙江民生休闲",
-      "programs": 64,
+      "programs": 48,
       "todayPrograms": 24,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [
         "浙江民生"
       ],
@@ -6814,9 +6786,9 @@
     {
       "id": "浙江教科影视",
       "name": "浙江教科影视",
-      "programs": 16,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "浙江教科",
         "浙江电视台教育科技频道"
@@ -6837,9 +6809,9 @@
     {
       "id": "浙江少儿",
       "name": "浙江少儿",
-      "programs": 64,
+      "programs": 48,
       "todayPrograms": 24,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [],
       "hasGap": false,
       "gaps": 0
@@ -6869,9 +6841,9 @@
     {
       "id": "杭州综合",
       "name": "杭州综合",
-      "programs": 26,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "杭州综合频道"
       ],
@@ -6881,9 +6853,9 @@
     {
       "id": "杭州西湖明珠",
       "name": "杭州西湖明珠",
-      "programs": 21,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "西湖明珠"
       ],
@@ -6893,9 +6865,9 @@
     {
       "id": "杭州生活",
       "name": "杭州生活",
-      "programs": 30,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "杭州生活频道"
       ],
@@ -6918,8 +6890,8 @@
     {
       "id": "杭州导视",
       "name": "杭州导视",
-      "programs": 22,
-      "todayPrograms": 0,
+      "programs": 26,
+      "todayPrograms": 16,
       "source": "epgpw",
       "aliases": [],
       "hasGap": false,
@@ -6960,8 +6932,8 @@
     {
       "id": "广西都市",
       "name": "广西都市",
-      "programs": 42,
-      "todayPrograms": 16,
+      "programs": 36,
+      "todayPrograms": 12,
       "source": "epgpw",
       "aliases": [
         "广西都市频道"
@@ -6972,26 +6944,26 @@
     {
       "id": "广西影视",
       "name": "广西影视",
-      "programs": 58,
-      "todayPrograms": 23,
+      "programs": 51,
+      "todayPrograms": 21,
       "source": "epgpw",
       "aliases": [
         "广西影视频道"
       ],
-      "hasGap": true,
-      "gaps": 1
+      "hasGap": false,
+      "gaps": 0
     },
     {
       "id": "广西新闻",
       "name": "广西新闻",
-      "programs": 94,
+      "programs": 80,
       "todayPrograms": 34,
       "source": "epgpw",
       "aliases": [
         "广西新闻频道"
       ],
-      "hasGap": false,
-      "gaps": 0
+      "hasGap": true,
+      "gaps": 1
     },
     {
       "id": "广西国际",
@@ -7008,8 +6980,8 @@
     {
       "id": "广西综艺旅游",
       "name": "广西综艺旅游",
-      "programs": 11,
-      "todayPrograms": 0,
+      "programs": 16,
+      "todayPrograms": 10,
       "source": "epgpw",
       "aliases": [
         "广西综艺旅游频道"
@@ -7020,9 +6992,9 @@
     {
       "id": "江西新闻",
       "name": "江西新闻",
-      "programs": 11,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "江西新闻频道"
       ],
@@ -7032,9 +7004,9 @@
     {
       "id": "江西少儿",
       "name": "江西少儿",
-      "programs": 9,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "江西少儿频道"
       ],
@@ -7044,9 +7016,9 @@
     {
       "id": "江西公共农业",
       "name": "江西公共农业",
-      "programs": 9,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "江西公共农业频道"
       ],
@@ -7056,9 +7028,9 @@
     {
       "id": "江西都市",
       "name": "江西都市",
-      "programs": 15,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "江西都市频道"
       ],
@@ -7068,9 +7040,9 @@
     {
       "id": "江西经济生活",
       "name": "江西经济生活",
-      "programs": 10,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "江西经济生活频道"
       ],
@@ -7140,8 +7112,8 @@
     {
       "id": "西安新闻综合",
       "name": "西安新闻综合",
-      "programs": 21,
-      "todayPrograms": 0,
+      "programs": 23,
+      "todayPrograms": 18,
       "source": "epgpw",
       "aliases": [
         "西安新闻"
@@ -7152,8 +7124,8 @@
     {
       "id": "西安都市",
       "name": "西安都市",
-      "programs": 13,
-      "todayPrograms": 0,
+      "programs": 17,
+      "todayPrograms": 12,
       "source": "epgpw",
       "aliases": [
         "西安都市频道"
@@ -7177,7 +7149,7 @@
       "id": "西安影视",
       "name": "西安影视",
       "programs": 19,
-      "todayPrograms": 0,
+      "todayPrograms": 18,
       "source": "epgpw",
       "aliases": [
         "西安影视频道"
@@ -7189,7 +7161,7 @@
       "id": "西安丝路",
       "name": "西安丝路",
       "programs": 20,
-      "todayPrograms": 0,
+      "todayPrograms": 18,
       "source": "epgpw",
       "aliases": [
         "西安丝路频道"
@@ -7200,8 +7172,8 @@
     {
       "id": "福建综合",
       "name": "福建综合",
-      "programs": 44,
-      "todayPrograms": 14,
+      "programs": 35,
+      "todayPrograms": 19,
       "source": "epgpw",
       "aliases": [
         "福建综合频道"
@@ -7212,8 +7184,8 @@
     {
       "id": "福建新闻",
       "name": "福建新闻",
-      "programs": 112,
-      "todayPrograms": 43,
+      "programs": 95,
+      "todayPrograms": 45,
       "source": "epgpw",
       "aliases": [
         "福建新闻频道"
@@ -7236,8 +7208,8 @@
     {
       "id": "福建少儿",
       "name": "福建少儿",
-      "programs": 42,
-      "todayPrograms": 14,
+      "programs": 33,
+      "todayPrograms": 17,
       "source": "epgpw",
       "aliases": [
         "福建少儿频道"
@@ -7248,7 +7220,7 @@
     {
       "id": "海峡卫视",
       "name": "海峡卫视",
-      "programs": 122,
+      "programs": 264,
       "todayPrograms": 42,
       "source": "epgpw",
       "aliases": [
@@ -7260,8 +7232,8 @@
     {
       "id": "厦门综合",
       "name": "厦门综合",
-      "programs": 22,
-      "todayPrograms": 0,
+      "programs": 28,
+      "todayPrograms": 21,
       "source": "epgpw",
       "aliases": [
         "厦门综合频道"
@@ -7392,8 +7364,8 @@
     {
       "id": "海南自贸",
       "name": "海南自贸",
-      "programs": 67,
-      "todayPrograms": 25,
+      "programs": 57,
+      "todayPrograms": 23,
       "source": "epgpw",
       "aliases": [
         "海南自贸频道"
@@ -7528,9 +7500,9 @@
     {
       "id": "云南影视",
       "name": "云南影视",
-      "programs": 40,
+      "programs": 23,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [
         "云南影视频道"
       ],
@@ -7540,9 +7512,9 @@
     {
       "id": "云南康旅",
       "name": "云南康旅",
-      "programs": 38,
+      "programs": 23,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [
         "云南康旅频道"
       ],
@@ -7552,9 +7524,9 @@
     {
       "id": "天津新闻",
       "name": "天津新闻",
-      "programs": 31,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "天津新闻频道"
       ],
@@ -7564,9 +7536,9 @@
     {
       "id": "天津文艺",
       "name": "天津文艺",
-      "programs": 32,
+      "programs": 18,
       "todayPrograms": 18,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [
         "天津文艺频道"
       ],
@@ -7576,9 +7548,9 @@
     {
       "id": "天津影视",
       "name": "天津影视",
-      "programs": 12,
+      "programs": 7,
       "todayPrograms": 7,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [
         "天津影视频道"
       ],
@@ -7588,9 +7560,9 @@
     {
       "id": "天津都市",
       "name": "天津都市",
-      "programs": 51,
+      "programs": 29,
       "todayPrograms": 29,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [
         "天津都市频道"
       ],
@@ -7600,9 +7572,9 @@
     {
       "id": "天津体育",
       "name": "天津体育",
-      "programs": 40,
+      "programs": 22,
       "todayPrograms": 22,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [
         "天津体育频道"
       ],
@@ -7612,9 +7584,9 @@
     {
       "id": "天津教育",
       "name": "天津教育",
-      "programs": 25,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "天津教育频道"
       ],
@@ -7624,9 +7596,9 @@
     {
       "id": "贵州公共",
       "name": "贵州公共",
-      "programs": 13,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "贵州公共频道"
       ],
@@ -7636,9 +7608,9 @@
     {
       "id": "贵州影视文艺",
       "name": "贵州影视文艺",
-      "programs": 16,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "贵州影视文艺频道"
       ],
@@ -7648,9 +7620,9 @@
     {
       "id": "贵州大众生活",
       "name": "贵州大众生活",
-      "programs": 11,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "贵州大众生活频道"
       ],
@@ -7672,9 +7644,9 @@
     {
       "id": "贵州科教健康",
       "name": "贵州科教健康",
-      "programs": 13,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "贵州科教健康频道"
       ],
@@ -7684,9 +7656,9 @@
     {
       "id": "宁夏公共",
       "name": "宁夏公共",
-      "programs": 34,
+      "programs": 13,
       "todayPrograms": 13,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [
         "宁夏公共频道"
       ],
@@ -7732,8 +7704,8 @@
     {
       "id": "山西社会与法治",
       "name": "山西社会与法治",
-      "programs": 54,
-      "todayPrograms": 32,
+      "programs": 45,
+      "todayPrograms": 34,
       "source": "epgpw",
       "aliases": [
         "山西社会法治"
@@ -7744,8 +7716,8 @@
     {
       "id": "山西影视",
       "name": "山西影视",
-      "programs": 87,
-      "todayPrograms": 33,
+      "programs": 78,
+      "todayPrograms": 34,
       "source": "epgpw",
       "aliases": [
         "山西影视频道"
@@ -7768,8 +7740,8 @@
     {
       "id": "藏语卫视",
       "name": "藏语卫视",
-      "programs": 34,
-      "todayPrograms": 0,
+      "programs": 45,
+      "todayPrograms": 33,
       "source": "epgpw",
       "aliases": [
         "西藏藏语卫视"
@@ -7780,8 +7752,8 @@
     {
       "id": "西藏影视文化",
       "name": "西藏影视文化",
-      "programs": 53,
-      "todayPrograms": 0,
+      "programs": 62,
+      "todayPrograms": 55,
       "source": "epgpw",
       "aliases": [
         "西藏影视文化频道"
@@ -7792,9 +7764,9 @@
     {
       "id": "甘肃少儿",
       "name": "甘肃少儿",
-      "programs": 35,
+      "programs": 18,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "zmt",
       "aliases": [
         "甘肃少儿频道"
       ],
@@ -7829,7 +7801,7 @@
       "id": "甘肃文化影视",
       "name": "甘肃文化影视",
       "programs": 11,
-      "todayPrograms": 0,
+      "todayPrograms": 10,
       "source": "epgpw",
       "aliases": [
         "甘肃文化影视频道"
@@ -7840,9 +7812,9 @@
     {
       "id": "青海经视",
       "name": "青海经视",
-      "programs": 18,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "青海经视频道"
       ],
@@ -7864,9 +7836,9 @@
     {
       "id": "青海都市",
       "name": "青海都市",
-      "programs": 20,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "青海都市频道"
       ],
@@ -7876,9 +7848,9 @@
     {
       "id": "黑龙江少儿",
       "name": "黑龙江少儿",
-      "programs": 24,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "黑龙江少儿频道"
       ],
@@ -7901,9 +7873,9 @@
     {
       "id": "黑龙江新闻法治",
       "name": "黑龙江新闻法治",
-      "programs": 20,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "黑龙江新闻法治频道"
       ],
@@ -7913,9 +7885,9 @@
     {
       "id": "黑龙江都市",
       "name": "黑龙江都市",
-      "programs": 15,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "黑龙江都市频道"
       ],
@@ -7925,9 +7897,9 @@
     {
       "id": "黑龙江文体",
       "name": "黑龙江文体",
-      "programs": 17,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "黑龙江文体频道"
       ],
@@ -7937,9 +7909,9 @@
     {
       "id": "黑龙江影视",
       "name": "黑龙江影视",
-      "programs": 23,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "黑龙江影视频道"
       ],
@@ -7973,9 +7945,9 @@
     {
       "id": "内蒙古农牧",
       "name": "内蒙古农牧",
-      "programs": 7,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "内蒙古农牧频道"
       ],
@@ -7997,9 +7969,9 @@
     {
       "id": "内蒙古少儿",
       "name": "内蒙古少儿",
-      "programs": 13,
+      "programs": 0,
       "todayPrograms": 0,
-      "source": "epgpw",
+      "source": "",
       "aliases": [
         "内蒙古少儿频道"
       ],
@@ -8047,8 +8019,8 @@
     {
       "id": "汉语综艺",
       "name": "汉语综艺",
-      "programs": 12,
-      "todayPrograms": 0,
+      "programs": 14,
+      "todayPrograms": 11,
       "source": "epgpw",
       "aliases": [
         "新疆汉语综艺",
